@@ -1,0 +1,10 @@
+.env
+*.vdi
+*.vmdk
+*.vbox-prev
+*.iso
+*.bak
+*.sql.gz
+__pycache__/
+venv/
+.DS_Store
